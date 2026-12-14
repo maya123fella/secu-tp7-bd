@@ -1,0 +1,115 @@
+/* Mise en forme du tableau principal de l'application. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    padding: 10px;
+    background: #087eae;
+    color: #fff;
+    text-align: center;
+}
+
+td {
+    padding: 9px;
+    border: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
+.col_number {
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+#p1,
+#p3 {
+    background: #eee;
+    font-size: 13px;
+}
+
+#p3 {
+    text-align: right;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 2px;
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.console {
+    background: #b58a00;
+}
+
+.delete {
+    background: #d71920;
+}
+
+.update {
+    background: #111;
+}
+
+.add {
+    background: #159447;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 5px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 15px auto;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th,
+    td {
+        padding: 6px 3px;
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+}
